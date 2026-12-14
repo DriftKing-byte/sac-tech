@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SAC Tech — Independent Software &amp; App Studio</title>
+  <meta name="description" content="SAC Tech is the independent software practice of Sai Ashutosh Chellarapu — crafting focused apps, data tooling, and practical software." />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%230a0c0e'/%3E%3Crect x='1' y='1' width='30' height='30' rx='6' fill='none' stroke='%23c8d7ea' stroke-opacity='0.35'/%3E%3Cpath d='M9 21L16 10L23 21H19.4L16 15.6L12.6 21H9Z' fill='%23f2f4f7'/%3E%3C/svg%3E" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="SAC Tech Home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none">
+            <rect x="2" y="2" width="20" height="20" rx="5" stroke="currentColor" stroke-width="1.4" stroke-opacity="0.45"/>
+            <path d="M7.5 16.5L12 7.5L16.5 16.5" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M9.6 13.5H14.4" stroke="currentColor" stroke-width="1.4" stroke-linecap="round"/>
+          </svg>
+        </span>
+        <span class="brand-name">SAC Tech</span>
+      </a>
+
+      <nav class="nav" aria-label="Primary">
+        <a href="#focus">Focus</a>
+        <a href="#building">In Progress</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="hero-media" aria-hidden="true">
+        <img
+          src="assets/hero-visual.jpg"
+          alt=""
+          class="hero-image"
+          decoding="async"
+          fetchpriority="high"
+        />
+        <div class="hero-scrim"></div>
+      </div>
+
+      <div class="container hero-content">
+        <div class="status-pill reveal">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span>Independent Studio &middot; Building Quietly</span>
+        </div>
+
+        <h1 id="hero-title" class="hero-title reveal">
+          Focused software &amp; apps,<br />crafted with restraint.
+        </h1>
+
+        <p class="hero-subtitle reveal">
+          SAC Tech is the independent software practice of Sai Ashutosh Chellarapu.
+          We design and build lightweight mobile &amp; web apps, practical data tools,
+          and clean everyday software.
+        </p>
+
+        <div class="hero-actions reveal">
+          <a href="#contact" class="btn btn-primary">Get in touch</a>
+          <a
+            href="https://github.com/DriftKing-byte"
+            target="_blank"
+            rel="noopener noreferrer"
+            class="btn btn-secondary"
+          >
+            GitHub
+            <svg width="14" height="14" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M4.5 11.5L11.5 4.5M11.5 4.5H6M11.5 4.5V10" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Focus -->
+    <section class="section" id="focus" aria-labelledby="focus-title">
+      <div class="container">
+        <div class="section-header reveal">
+          <p class="eyebrow">01 / Focus</p>
+          <h2 id="focus-title" class="section-title">What SAC Tech builds</h2>
+          <p class="section-lead">
+            Small, purposeful software built for speed, clarity, and real-world usefulness &mdash; without unnecessary complexity.
+          </p>
+        </div>
+
+        <div class="pillars-grid">
+          <article class="pillar-card reveal">
+            <span class="pillar-index">01</span>
+            <h3>Mobile &amp; Web Apps</h3>
+            <p>
+              Everyday utility and productivity apps designed to feel fast, uncluttered, and effortless across devices.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-index">02</span>
+            <h3>Data &amp; Cloud Tooling</h3>
+            <p>
+              Practical developer utilities for cloud cost visibility, structured data workflows, and privacy-aware pipelines.
+            </p>
+          </article>
+
+          <article class="pillar-card reveal">
+            <span class="pillar-index">03</span>
+            <h3>Applied Automation</h3>
+            <p>
+              Quiet background software that simplifies repetitive tasks and turns messy manual work into dependable tools.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Currently Building -->
+    <section class="section section-bordered" id="building" aria-labelledby="building-title">
+      <div class="container building-grid">
+        <div class="building-copy reveal">
+          <p class="eyebrow">02 / In Progress</p>
+          <h2 id="building-title" class="section-title">Currently in the workshop</h2>
+          <p class="building-text">
+            SAC Tech is in its early stages. Several apps and software tools are actively being designed, prototyped, and refined behind the scenes &mdash; keeping things intentionally low-key until they are polished enough to publish.
+          </p>
+
+          <ul class="roadmap-list" aria-label="Current areas in development">
+            <li>
+              <span class="roadmap-name">Everyday Mobile Apps</span>
+              <span class="roadmap-status">In Development</span>
+            </li>
+            <li>
+              <span class="roadmap-name">Cloud &amp; Data Utilities</span>
+              <span class="roadmap-status">Prototyping</span>
+            </li>
+            <li>
+              <span class="roadmap-name">First Public Releases</span>
+              <span class="roadmap-status">Coming Soon</span>
+            </li>
+          </ul>
+        </div>
+
+        <figure class="craft-frame reveal">
+          <img
+            src="assets/studio-craft.jpg"
+            alt="Layered smoked optical glass and brushed gunmetal aluminum plates"
+            class="craft-image"
+            loading="lazy"
+            decoding="async"
+          />
+          <figcaption class="craft-caption">
+            <span>Craft over noise</span>
+            <span>Est. 2026</span>
+          </figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section section-bordered" id="contact" aria-labelledby="contact-title">
+      <div class="container contact-wrap reveal">
+        <div class="contact-copy">
+          <p class="eyebrow">03 / Contact</p>
+          <h2 id="contact-title" class="section-title">Say hello</h2>
+          <p class="section-lead">
+            Have a question, an idea, or just want to connect? Reach out directly by email or follow along on GitHub.
+          </p>
+        </div>
+
+        <div class="contact-actions">
+          <a href="mailto:saiashutosh.c@gmail.com" class="btn btn-primary">
+            saiashutosh.c@gmail.com
+          </a>
+          <button type="button" class="btn btn-secondary" id="copy-email-btn" data-email="saiashutosh.c@gmail.com">
+            <span class="copy-label">Copy email</span>
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year">2026</span> SAC Tech &middot; Sai Ashutosh Chellarapu</p>
+      <div class="footer-links">
+        <a href="https://github.com/DriftKing-byte" target="_blank" rel="noopener noreferrer">GitHub</a>
+        <a href="mailto:saiashutosh.c@gmail.com">Email</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
